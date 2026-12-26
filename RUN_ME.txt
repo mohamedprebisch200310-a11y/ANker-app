@@ -1,0 +1,6 @@
+Windows: double-click RUN_ME.bat  (or run it from the terminal inside this folder)
+Manual:
+flutter create --platforms=android --org com.example --project-name anker_store_app .
+(copy app_icons\* into android\app\src\main\res\)
+flutter pub get
+flutter run
